@@ -19,6 +19,26 @@
         <h3>Total Tickets</h3>
         <p>0</p>
       </section>
+      <section>
+        <h2>Create Support Ticket</h2>
+
+        <form id="ticketForm">
+          <label for="ticketTitle">Ticket Title</label>
+          <input type="text" id="ticketTitle" required />
+
+          <label for="description">Description</label>
+          <textarea id="description" required></textarea>
+
+          <label for="priority">Priority</label>
+          <select id="priority">
+            <option value="Low">Low</option>
+            <option value="Medium">Medium</option>
+            <option value="High">High</option>
+          </select>
+
+          <button type="submit">Create Ticket</button>
+        </form>
+      </section>
     </main>
 
     <script src="script.js"></script>
