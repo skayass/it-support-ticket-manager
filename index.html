@@ -12,12 +12,11 @@
       <h1>IT Support Ticket Manager</h1>
       <p>Create, track, and manage IT support requests.</p>
     </header>
-
     <main>
       <h2>Dashboard</h2>
       <section>
         <h3>Total Tickets</h3>
-        <p>0</p>
+        <p id="totalTickets">0</p>
       </section>
       <section>
         <h2>Create Support Ticket</h2>
@@ -38,6 +37,10 @@
 
           <button type="submit">Create Ticket</button>
         </form>
+      </section>
+      <section>
+        <h2>Support Tickets</h2>
+        <ul id="ticketList"></ul>
       </section>
     </main>
 
